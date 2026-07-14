@@ -1,0 +1,401 @@
+<svg width="100%" viewBox="0 0 1180 610" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>BluHExH — Biometric Developer Profile</title>
+<defs>
+  <clipPath id="canvasClip"><rect width="1180" height="610" rx="26"/></clipPath>
+  <clipPath id="marqueeClip"><rect width="1132" height="32" rx="10"/></clipPath>
+  <clipPath id="bioClip"><rect width="380" height="514" rx="18"/></clipPath>
+  <clipPath id="headClip"><rect width="736" height="92" rx="18"/></clipPath>
+  <clipPath id="profClip"><rect width="360" height="195" rx="18"/></clipPath>
+  <clipPath id="statClip"><rect width="360" height="195" rx="18"/></clipPath>
+  <clipPath id="skillClip"><rect width="360" height="195" rx="18"/></clipPath>
+  <clipPath id="connClip"><rect width="360" height="195" rx="18"/></clipPath>
+
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1180" y2="610" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#020203"/><stop offset="0.5" stop-color="#050507"/><stop offset="1" stop-color="#010102"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="0.12" cy="0.1" r="0.5"><stop offset="0" stop-color="#FF2D55" stop-opacity="0.30"/><stop offset="1" stop-color="#FF2D55" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0.9" cy="0.15" r="0.45"><stop offset="0" stop-color="#00E5FF" stop-opacity="0.26"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowC" cx="0.5" cy="0.98" r="0.55"><stop offset="0" stop-color="#39FF88" stop-opacity="0.18"/><stop offset="1" stop-color="#39FF88" stop-opacity="0"/></radialGradient>
+
+  <linearGradient id="panelFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0c0c10" stop-opacity="0.72"/><stop offset="1" stop-color="#08080b" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="panelFill2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0a0a0e" stop-opacity="0.55"/><stop offset="1" stop-color="#0a0a0e" stop-opacity="0.25"/>
+  </linearGradient>
+  <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF2D55"/><stop offset="0.5" stop-color="#00E5FF"/><stop offset="1" stop-color="#39FF88"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="figureGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#00E5FF" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#FF2D55" stop-opacity="0.85"/>
+  </linearGradient>
+  <linearGradient id="reflectGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/><stop offset="0.2" stop-color="#ffffff" stop-opacity="0.01"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="glowStrong" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="glowPulse" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2" result="b"><animate attributeName="stdDeviation" values="1.5;4;1.5" dur="3s" repeatCount="indefinite"/></feGaussianBlur><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="pillPulse" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.3" result="b"><animate attributeName="stdDeviation" values="1;2.3;1" dur="2.8s" repeatCount="indefinite"/></feGaussianBlur><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="noiseF" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.03 0"/></filter>
+
+  <mask id="bodyMask">
+    <g fill="#fff">
+      <circle cx="190" cy="95" r="23"/>
+      <rect x="180" y="113" width="20" height="18" rx="4"/>
+      <path d="M148,131 C138,165 143,205 163,232 L217,232 C237,205 242,165 232,131 C210,118 170,118 148,131 Z"/>
+      <rect x="160" y="228" width="60" height="24" rx="8"/>
+      <path d="M172,244 L166,452 L192,452 L196,244 Z"/>
+      <path d="M208,244 L204,452 L230,452 L224,244 Z"/>
+      <path d="M150,133 Q126,210 122,288 L140,292 Q146,212 168,138 Z"/>
+      <path d="M230,133 Q254,210 258,288 L240,292 Q234,212 212,138 Z"/>
+    </g>
+  </mask>
+
+  <style>
+    .lbl{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#9CA3AF;font-size:11.5px;}
+    .val{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F5F5F7;font-size:12px;font-weight:700;}
+    .mono{font-family:'Cascadia Code','Fira Code',Consolas,Menlo,monospace;}
+    .stat-num{font-family:'Segoe UI',Inter,sans-serif;font-size:19px;font-weight:800;}
+    .stat-lbl{font-family:'Segoe UI',Inter,sans-serif;font-size:8.5px;fill:#6B7280;letter-spacing:0.3px;}
+    .cardhead{font-family:'Segoe UI',Inter,sans-serif;font-size:10px;font-weight:700;fill:#6B7280;letter-spacing:1.8px;}
+    .pill{transition:transform .2s ease;}
+    .pill:hover{transform:scale(1.08);}
+    .sicon:hover circle{stroke-width:2;}
+  </style>
+</defs>
+
+<g clip-path="url(#canvasClip)">
+  <rect width="1180" height="610" fill="url(#bgGrad)"/>
+  <rect width="1180" height="610" fill="url(#glowA)"><animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/></rect>
+  <rect width="1180" height="610" fill="url(#glowB)"><animate attributeName="opacity" values="1;0.6;1" dur="7s" repeatCount="indefinite"/></rect>
+  <rect width="1180" height="610" fill="url(#glowC)"><animate attributeName="opacity" values="0.6;1;0.6" dur="9s" repeatCount="indefinite"/></rect>
+  <rect width="1180" height="610" filter="url(#noiseF)" style="mix-blend-mode:overlay"/>
+
+  <!-- digital rain columns (pure vector, no font dependency) -->
+  <g stroke="#00E5FF" stroke-width="2" opacity="0.5">
+    <line x1="90" y1="-40" x2="90" y2="10"><animate attributeName="y1" values="-40;620" dur="6s" repeatCount="indefinite"/><animate attributeName="y2" values="10;670" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.5;0" dur="6s" repeatCount="indefinite"/></line>
+    <line x1="250" y1="-80" x2="250" y2="-30"><animate attributeName="y1" values="-80;580" dur="7.5s" repeatCount="indefinite"/><animate attributeName="y2" values="-30;630" dur="7.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.4;0" dur="7.5s" repeatCount="indefinite"/></line>
+    <line x1="980" y1="-60" x2="980" y2="-10"><animate attributeName="y1" values="-60;600" dur="6.8s" repeatCount="indefinite"/><animate attributeName="y2" values="-10;650" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.45;0" dur="6.8s" repeatCount="indefinite"/></line>
+    <line x1="1120" y1="-100" x2="1120" y2="-50"><animate attributeName="y1" values="-100;560" dur="8.2s" repeatCount="indefinite"/><animate attributeName="y2" values="-50;610" dur="8.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.4;0" dur="8.2s" repeatCount="indefinite"/></line>
+  </g>
+
+  <g fill="#00E5FF">
+    <circle r="1.6" opacity="0.7"><animateMotion path="M120,60 C200,20 260,90 340,40 C420,-10 480,60 560,30" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.85;0.15" dur="3s" repeatCount="indefinite"/></circle>
+    <circle r="1.2" opacity="0.6" fill="#FF2D55"><animateMotion path="M900,540 C820,510 780,570 700,530 C620,490 560,550 500,510" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.7;0.1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle r="1.8" opacity="0.6" fill="#39FF88"><animateMotion path="M700,560 C760,530 800,570 860,540 C920,510 960,550 1020,520" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.7;0.1" dur="4.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1177" height="607" rx="25" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <g stroke="#FF2D55" stroke-width="1.6" fill="none" opacity="0.5">
+    <path d="M14,34 V14 H34"><animate attributeName="opacity" values="0.25;0.75;0.25" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M1146,14 H1166 V34"><animate attributeName="opacity" values="0.25;0.75;0.25" dur="3.4s" repeatCount="indefinite"/></path>
+    <path d="M14,576 V596 H34"><animate attributeName="opacity" values="0.25;0.75;0.25" dur="3.8s" repeatCount="indefinite"/></path>
+    <path d="M1146,596 H1166 V576"><animate attributeName="opacity" values="0.25;0.75;0.25" dur="4.1s" repeatCount="indefinite"/></path>
+  </g>
+
+  <!-- ===== TOP MARQUEE ===== -->
+  <g transform="translate(24,24)">
+    <g clip-path="url(#marqueeClip)">
+      <rect width="1132" height="32" fill="url(#panelFill)"/>
+      <rect width="1132" height="32" rx="10" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <g class="mono" font-size="11.5" fill="#00E5FF">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,20;-829,20" dur="16s" repeatCount="indefinite"/>
+          <text x="0" y="0">ACCESS GRANTED   //   IDENTITY VERIFIED   //   SYSTEM ONLINE   //   BLUHEXH.SYS   //   CLEARANCE LEVEL 5   //   </text>
+          <text x="829" y="0">ACCESS GRANTED   //   IDENTITY VERIFIED   //   SYSTEM ONLINE   //   BLUHEXH.SYS   //   CLEARANCE LEVEL 5   //   </text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ===== LEFT: BIOMETRIC SCAN ===== -->
+  <g transform="translate(24,72)">
+    <g clip-path="url(#bioClip)"><rect width="380" height="514" fill="url(#panelFill)"/><rect width="380" height="514" fill="url(#reflectGrad)"/></g>
+    <rect width="380" height="514" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+
+    <g transform="translate(18,16)">
+      <circle cx="5" cy="5" r="4.5" fill="#FF2D55"><animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <text x="18" y="9" class="mono" font-size="10.5" fill="#9CA3AF">biometric_scan.sys</text>
+      <text x="344" y="9" text-anchor="end" class="mono" font-size="9.5" fill="#39FF88">● LIVE</text>
+    </g>
+    <line x1="18" y1="34" x2="362" y2="34" stroke="rgba(255,255,255,0.09)"/>
+
+    <g transform="translate(0,0)">
+      <line x1="54" y1="66" x2="54" y2="470" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/><line x1="42" y1="66.0" x2="54" y2="66.0" stroke="#00E5FF" stroke-width="1.2" opacity="0.7"/><text x="34" y="69.5" text-anchor="end" class="mono" font-size="9" fill="#6B7280">190</text><line x1="42" y1="167.0" x2="54" y2="167.0" stroke="#00E5FF" stroke-width="1.2" opacity="0.7"/><text x="34" y="170.5" text-anchor="end" class="mono" font-size="9" fill="#6B7280">180</text><line x1="42" y1="268.0" x2="54" y2="268.0" stroke="#00E5FF" stroke-width="1.2" opacity="0.7"/><text x="34" y="271.5" text-anchor="end" class="mono" font-size="9" fill="#6B7280">170</text><line x1="42" y1="369.0" x2="54" y2="369.0" stroke="#00E5FF" stroke-width="1.2" opacity="0.7"/><text x="34" y="372.5" text-anchor="end" class="mono" font-size="9" fill="#6B7280">160</text><line x1="42" y1="470.0" x2="54" y2="470.0" stroke="#00E5FF" stroke-width="1.2" opacity="0.7"/><text x="34" y="473.5" text-anchor="end" class="mono" font-size="9" fill="#6B7280">150</text>
+
+      <g mask="url(#bodyMask)">
+        <rect x="0" y="60" width="380" height="418" fill="url(#figureGrad)" opacity="0.14"/>
+        <g stroke="#00E5FF" stroke-width="0.7" opacity="0.55">
+          <animateTransform attributeName="transform" type="translate" values="0,0" dur="1s"/>
+        </g>
+        <g stroke-width="1" opacity="0.5">
+        <line x1="60" y1="64" x2="320" y2="64" stroke="#00E5FF"/><line x1="60" y1="71" x2="320" y2="71" stroke="#FF2D55"/><line x1="60" y1="78" x2="320" y2="78" stroke="#00E5FF"/><line x1="60" y1="85" x2="320" y2="85" stroke="#FF2D55"/><line x1="60" y1="92" x2="320" y2="92" stroke="#00E5FF"/><line x1="60" y1="99" x2="320" y2="99" stroke="#FF2D55"/><line x1="60" y1="106" x2="320" y2="106" stroke="#00E5FF"/><line x1="60" y1="113" x2="320" y2="113" stroke="#FF2D55"/><line x1="60" y1="120" x2="320" y2="120" stroke="#00E5FF"/><line x1="60" y1="127" x2="320" y2="127" stroke="#FF2D55"/><line x1="60" y1="134" x2="320" y2="134" stroke="#00E5FF"/><line x1="60" y1="141" x2="320" y2="141" stroke="#FF2D55"/><line x1="60" y1="148" x2="320" y2="148" stroke="#00E5FF"/><line x1="60" y1="155" x2="320" y2="155" stroke="#FF2D55"/><line x1="60" y1="162" x2="320" y2="162" stroke="#00E5FF"/><line x1="60" y1="169" x2="320" y2="169" stroke="#FF2D55"/><line x1="60" y1="176" x2="320" y2="176" stroke="#00E5FF"/><line x1="60" y1="183" x2="320" y2="183" stroke="#FF2D55"/><line x1="60" y1="190" x2="320" y2="190" stroke="#00E5FF"/><line x1="60" y1="197" x2="320" y2="197" stroke="#FF2D55"/><line x1="60" y1="204" x2="320" y2="204" stroke="#00E5FF"/><line x1="60" y1="211" x2="320" y2="211" stroke="#FF2D55"/><line x1="60" y1="218" x2="320" y2="218" stroke="#00E5FF"/><line x1="60" y1="225" x2="320" y2="225" stroke="#FF2D55"/><line x1="60" y1="232" x2="320" y2="232" stroke="#00E5FF"/><line x1="60" y1="239" x2="320" y2="239" stroke="#FF2D55"/><line x1="60" y1="246" x2="320" y2="246" stroke="#00E5FF"/><line x1="60" y1="253" x2="320" y2="253" stroke="#FF2D55"/><line x1="60" y1="260" x2="320" y2="260" stroke="#00E5FF"/><line x1="60" y1="267" x2="320" y2="267" stroke="#FF2D55"/><line x1="60" y1="274" x2="320" y2="274" stroke="#00E5FF"/><line x1="60" y1="281" x2="320" y2="281" stroke="#FF2D55"/><line x1="60" y1="288" x2="320" y2="288" stroke="#00E5FF"/><line x1="60" y1="295" x2="320" y2="295" stroke="#FF2D55"/><line x1="60" y1="302" x2="320" y2="302" stroke="#00E5FF"/><line x1="60" y1="309" x2="320" y2="309" stroke="#FF2D55"/><line x1="60" y1="316" x2="320" y2="316" stroke="#00E5FF"/><line x1="60" y1="323" x2="320" y2="323" stroke="#FF2D55"/><line x1="60" y1="330" x2="320" y2="330" stroke="#00E5FF"/><line x1="60" y1="337" x2="320" y2="337" stroke="#FF2D55"/><line x1="60" y1="344" x2="320" y2="344" stroke="#00E5FF"/><line x1="60" y1="351" x2="320" y2="351" stroke="#FF2D55"/><line x1="60" y1="358" x2="320" y2="358" stroke="#00E5FF"/><line x1="60" y1="365" x2="320" y2="365" stroke="#FF2D55"/><line x1="60" y1="372" x2="320" y2="372" stroke="#00E5FF"/><line x1="60" y1="379" x2="320" y2="379" stroke="#FF2D55"/><line x1="60" y1="386" x2="320" y2="386" stroke="#00E5FF"/><line x1="60" y1="393" x2="320" y2="393" stroke="#FF2D55"/><line x1="60" y1="400" x2="320" y2="400" stroke="#00E5FF"/><line x1="60" y1="407" x2="320" y2="407" stroke="#FF2D55"/><line x1="60" y1="414" x2="320" y2="414" stroke="#00E5FF"/><line x1="60" y1="421" x2="320" y2="421" stroke="#FF2D55"/><line x1="60" y1="428" x2="320" y2="428" stroke="#00E5FF"/><line x1="60" y1="435" x2="320" y2="435" stroke="#FF2D55"/><line x1="60" y1="442" x2="320" y2="442" stroke="#00E5FF"/><line x1="60" y1="449" x2="320" y2="449" stroke="#FF2D55"/><line x1="60" y1="456" x2="320" y2="456" stroke="#00E5FF"/><line x1="60" y1="463" x2="320" y2="463" stroke="#FF2D55"/><line x1="60" y1="470" x2="320" y2="470" stroke="#00E5FF"/>
+        </g>
+        <rect x="0" y="60" width="380" height="8" fill="#F5F5F7" opacity="0.9">
+          <animate attributeName="y" values="60;470;60" dur="4.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g fill="none" stroke="url(#figureGrad)" stroke-width="2" filter="url(#glow)" stroke-linejoin="round" stroke-linecap="round" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="0.3s" dur="0.8s" fill="freeze"/>
+        <circle cx="190" cy="95" r="23"/>
+        <rect x="180" y="113" width="20" height="18" rx="4"/>
+        <path d="M148,131 C138,165 143,205 163,232 L217,232 C237,205 242,165 232,131 C210,118 170,118 148,131 Z"/>
+        <rect x="160" y="228" width="60" height="24" rx="8"/>
+        <path d="M172,244 L166,452 L192,452 L196,244 Z"/>
+        <path d="M208,244 L204,452 L230,452 L224,244 Z"/>
+        <path d="M150,133 Q126,210 122,288 L140,292 Q146,212 168,138 Z"/>
+        <path d="M230,133 Q254,210 258,288 L240,292 Q234,212 212,138 Z"/>
+      </g>
+
+      <!-- targeting corner brackets around figure -->
+      <g stroke="#FF2D55" stroke-width="1.4" fill="none" opacity="0.7">
+        <path d="M110,66 h14 M110,66 v14"/>
+        <path d="M270,66 h-14 M270,66 v14"/>
+        <path d="M110,462 h14 M110,462 v-14"/>
+        <path d="M270,462 h-14 M270,462 v-14"/>
+        <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.2s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <line x1="18" y1="486" x2="362" y2="486" stroke="rgba(255,255,255,0.09)"/>
+    <g transform="translate(18,504)" opacity="0">
+      <animate attributeName="opacity" values="0;1" begin="1.6s" dur="0.5s" fill="freeze"/>
+      <text x="0" y="0" class="mono" font-size="10" fill="#6B7280">HEIGHT <tspan fill="#F5F5F7" font-weight="700">175CM</tspan></text>
+      <text x="130" y="0" class="mono" font-size="10" fill="#6B7280">STATUS <tspan fill="#39FF88" font-weight="700">VERIFIED</tspan></text>
+      <text x="270" y="0" class="mono" font-size="10" fill="#6B7280">ID <tspan fill="#F5F5F7" font-weight="700">BLX-001</tspan></text>
+    </g>
+  </g>
+
+  <!-- ===== RIGHT SIDE ===== -->
+  <g transform="translate(420,72)">
+    <g clip-path="url(#headClip)"><rect width="736" height="92" fill="url(#panelFill)"/><rect width="736" height="92" fill="url(#reflectGrad)"/></g>
+    <rect width="736" height="92" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+
+    <g transform="translate(26,34)">
+      <text x="0" y="0" class="mono" font-size="12" fill="#9CA3AF">IDENTITY //</text>
+      <g transform="translate(0,30)">
+        <text font-family="'Cascadia Code',monospace" font-size="30" font-weight="800" fill="#FF2D55" opacity="0.5"><animate attributeName="x" values="0;-1.5;1;0" dur="0.25s" repeatCount="indefinite"/>BluHExH</text>
+        <text font-family="'Cascadia Code',monospace" font-size="30" font-weight="800" fill="#00E5FF" opacity="0.5"><animate attributeName="x" values="0;1.5;-1;0" dur="0.3s" repeatCount="indefinite"/>BluHExH</text>
+        <text font-family="'Cascadia Code',monospace" font-size="30" font-weight="800" fill="url(#accentGrad)" filter="url(#glowPulse)">BluHExH</text>
+      </g>
+    </g>
+
+    <g transform="translate(300,50)" class="mono" font-size="16">
+      <text x="0" y="0" fill="#00E5FF">&gt;</text>
+      <g transform="translate(15,0)">
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0000;0.0067;0.2000;1" dur="15s" repeatCount="indefinite"/>
+          <clipPath id="hpd0"><rect x="0" y="-15" width="0" height="22"><animate attributeName="width" values="0;0;168;168" keyTimes="0;0.0000;0.0600;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+          <g clip-path="url(#hpd0)"><text x="0" y="0" fill="#F5F5F7">Frontend Engineer</text></g>
+          <rect x="171" y="-13" width="7" height="16" fill="#00E5FF"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2000;0.2067;0.4000;1" dur="15s" repeatCount="indefinite"/>
+          <clipPath id="hpd1"><rect x="0" y="-15" width="0" height="22"><animate attributeName="width" values="0;0;204;204" keyTimes="0;0.2000;0.2600;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+          <g clip-path="url(#hpd1)"><text x="0" y="0" fill="#F5F5F7">Full Stack Developer</text></g>
+          <rect x="207" y="-13" width="7" height="16" fill="#00E5FF"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4000;0.4067;0.6000;1" dur="15s" repeatCount="indefinite"/>
+          <clipPath id="hpd2"><rect x="0" y="-15" width="0" height="22"><animate attributeName="width" values="0;0;240;240" keyTimes="0;0.4000;0.4600;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+          <g clip-path="url(#hpd2)"><text x="0" y="0" fill="#F5F5F7">Open Source Contributor</text></g>
+          <rect x="243" y="-13" width="7" height="16" fill="#00E5FF"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6000;0.6067;0.8000;1" dur="15s" repeatCount="indefinite"/>
+          <clipPath id="hpd3"><rect x="0" y="-15" width="0" height="22"><animate attributeName="width" values="0;0;124;124" keyTimes="0;0.6000;0.6600;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+          <g clip-path="url(#hpd3)"><text x="0" y="0" fill="#F5F5F7">UI Engineer</text></g>
+          <rect x="127" y="-13" width="7" height="16" fill="#00E5FF"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.8000;0.8067;1.0000;1" dur="15s" repeatCount="indefinite"/>
+          <clipPath id="hpd4"><rect x="0" y="-15" width="0" height="22"><animate attributeName="width" values="0;0;152;152" keyTimes="0;0.8000;0.8600;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+          <g clip-path="url(#hpd4)"><text x="0" y="0" fill="#F5F5F7">AI Enthusiast</text></g>
+          <rect x="155" y="-13" width="7" height="16" fill="#00E5FF"><animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></rect>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(710,24)" text-anchor="end">
+      <circle cx="-6" cy="4" r="3" fill="#39FF88"><animate attributeName="opacity" values="1;0.35;1" dur="1.5s" repeatCount="indefinite"/></circle>
+      <text x="-14" y="8" class="mono lbl" font-size="10">ONLINE</text>
+    </g>
+    <g transform="translate(710,46)" text-anchor="end">
+      <text x="0" y="8" class="mono lbl" font-size="10" fill="#FF2D55">CLEARANCE LV.5</text>
+    </g>
+
+    <rect x="0" y="90" width="736" height="2" fill="url(#accentGrad)" opacity="0.75"/>
+  </g>
+
+  <g transform="translate(420,180)">
+    <g clip-path="url(#profClip)"><rect width="360" height="195" fill="url(#panelFill)"/><rect width="360" height="195" fill="url(#reflectGrad)"/></g>
+    <rect width="360" height="195" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <g transform="translate(20,26)">
+      <text x="0" y="0" class="cardhead">PROFILE.DATA</text>
+      <g transform="translate(0,24)">
+      <g transform="translate(0,0)" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="0.50s" dur="0.35s" fill="freeze"/>
+        <circle cx="4" cy="-4" r="2.6" fill="#FF2D55"/>
+        <text x="14" y="0" class="lbl">Location</text>
+        <text x="128" y="0" class="val">Dhaka, Bangladesh</text>
+      </g>
+      <g transform="translate(0,33)" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="0.68s" dur="0.35s" fill="freeze"/>
+        <circle cx="4" cy="-4" r="2.6" fill="#00E5FF"/>
+        <text x="14" y="0" class="lbl">Education</text>
+        <text x="128" y="0" class="val">B.Sc. in CSE, Bangladesh</text>
+      </g>
+      <g transform="translate(0,66)" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="0.86s" dur="0.35s" fill="freeze"/>
+        <circle cx="4" cy="-4" r="2.6" fill="#39FF88"/>
+        <text x="14" y="0" class="lbl">Current Focus</text>
+        <text x="128" y="0" class="val">Full-Stack &amp; AI Projects</text>
+      </g>
+      <g transform="translate(0,99)" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="1.04s" dur="0.35s" fill="freeze"/>
+        <circle cx="4" cy="-4" r="2.6" fill="#FF2D55"/>
+        <text x="14" y="0" class="lbl">Portfolio</text>
+        <a xlink:href="https://sawon2026.github.io/sawon.github.io" href="https://sawon2026.github.io/sawon.github.io"><text x="128" y="0" class="val" fill="url(#accentGrad)">sawon2026.github.io</text></a>
+      </g>
+      <g transform="translate(0,132)" opacity="0">
+        <animate attributeName="opacity" values="0;1" begin="1.22s" dur="0.35s" fill="freeze"/>
+        <circle cx="4" cy="-4" r="2.6" fill="#00E5FF"/>
+        <text x="14" y="0" class="lbl">Email</text>
+        <a xlink:href="mailto:cyber17official.bd@gmail.com" href="mailto:cyber17official.bd@gmail.com"><text x="128" y="0" class="val" fill="url(#accentGrad)">cyber17official.bd@gmail.com</text></a>
+      </g>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(796,180)">
+    <g clip-path="url(#statClip)"><rect width="360" height="195" fill="url(#panelFill)"/><rect width="360" height="195" fill="url(#reflectGrad)"/></g>
+    <rect width="360" height="195" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <g transform="translate(20,26)">
+      <text x="0" y="0" class="cardhead">ACTIVITY.STATS</text>
+      <g transform="translate(0,16)">
+      <g class="pill" transform="translate(0,0)">
+        <rect width="156" height="67" rx="10" fill="url(#panelFill2)" stroke="#FF2D55" stroke-width="1" filter="url(#pillPulse)"/>
+        <text x="78.0" y="31.5" text-anchor="middle" class="stat-num" fill="url(#accentGrad)">25+</text>
+        <text x="78.0" y="48.5" text-anchor="middle" class="stat-lbl">Projects Shipped</text>
+      </g>
+      <g class="pill" transform="translate(164,0)">
+        <rect width="156" height="67" rx="10" fill="url(#panelFill2)" stroke="#00E5FF" stroke-width="1" filter="url(#pillPulse)"/>
+        <text x="78.0" y="31.5" text-anchor="middle" class="stat-num" fill="url(#accentGrad)">120+</text>
+        <text x="78.0" y="48.5" text-anchor="middle" class="stat-lbl">GitHub Streak (d)</text>
+      </g>
+      <g class="pill" transform="translate(0,75)">
+        <rect width="156" height="67" rx="10" fill="url(#panelFill2)" stroke="#39FF88" stroke-width="1" filter="url(#pillPulse)"/>
+        <text x="78.0" y="31.5" text-anchor="middle" class="stat-num" fill="url(#accentGrad)">3+</text>
+        <text x="78.0" y="48.5" text-anchor="middle" class="stat-lbl">Years Coding</text>
+      </g>
+      <g class="pill" transform="translate(164,75)">
+        <rect width="156" height="67" rx="10" fill="url(#panelFill2)" stroke="#FF2D55" stroke-width="1" filter="url(#pillPulse)"/>
+        <text x="78.0" y="31.5" text-anchor="middle" class="stat-num" fill="url(#accentGrad)">10+</text>
+        <text x="78.0" y="48.5" text-anchor="middle" class="stat-lbl">OSS Contribs</text>
+      </g>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(420,391)">
+    <g clip-path="url(#skillClip)"><rect width="360" height="195" fill="url(#panelFill)"/><rect width="360" height="195" fill="url(#reflectGrad)"/></g>
+    <rect width="360" height="195" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <g transform="translate(20,26)">
+      <text x="0" y="0" class="cardhead">SKILLS &amp; TOOLS</text>
+      <g transform="translate(0,18)" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600">
+        <g class="pill" transform="translate(0,0)">
+          <rect width="62" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="31.0" y="18.0" text-anchor="middle" fill="#F5F5F7">React</text>
+        </g>
+        <g class="pill" transform="translate(70,0)">
+          <rect width="74" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="37.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Next.js</text>
+        </g>
+        <g class="pill" transform="translate(152,0)">
+          <rect width="74" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="37.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Node.js</text>
+        </g>
+        <g class="pill" transform="translate(0,37)">
+          <rect width="98" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="49.0" y="18.0" text-anchor="middle" fill="#F5F5F7">TypeScript</text>
+        </g>
+        <g class="pill" transform="translate(106,37)">
+          <rect width="84" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="42.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Tailwind</text>
+        </g>
+        <g class="pill" transform="translate(198,37)">
+          <rect width="70" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="35.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Python</text>
+        </g>
+        <g class="pill" transform="translate(0,74)">
+          <rect width="74" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="37.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Docker</text>
+        </g>
+        <g class="pill" transform="translate(82,74)">
+          <rect width="88" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="44.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Postgres</text>
+        </g>
+        <g class="pill" transform="translate(178,74)">
+          <rect width="56" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="28.0" y="18.0" text-anchor="middle" fill="#F5F5F7">AWS</text>
+        </g>
+        <g class="pill" transform="translate(242,74)">
+          <rect width="48" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="24.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Git</text>
+        </g>
+        <g class="pill" transform="translate(0,111)">
+          <rect width="66" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="33.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Figma</text>
+        </g>
+        <g class="pill" transform="translate(74,111)">
+          <rect width="64" height="28" rx="14" fill="rgba(255,45,85,0.12)" stroke="url(#accentGrad)" stroke-width="1" filter="url(#pillPulse)"/>
+          <text x="32.0" y="18.0" text-anchor="middle" fill="#F5F5F7">Redis</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(796,391)">
+    <g clip-path="url(#connClip)"><rect width="360" height="195" fill="url(#panelFill)"/><rect width="360" height="195" fill="url(#reflectGrad)"/></g>
+    <rect width="360" height="195" rx="18" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <g transform="translate(20,26)">
+      <text x="0" y="0" class="cardhead">CONNECT</text>
+      <g transform="translate(0,20)">
+        <g class="sicon">
+          <a xlink:href="https://github.com/sawon2026" href="https://github.com/sawon2026">
+            <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,0.05)" stroke="url(#accentGrad)" stroke-width="1.2" filter="url(#pillPulse)"/>
+            <text x="16" y="21" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#F5F5F7">GH</text>
+          </a>
+        </g>
+        <g class="sicon" transform="translate(50,0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,0.05)" stroke="url(#accentGrad)" stroke-width="1.2" filter="url(#pillPulse)"/>
+          <text x="16" y="21" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">in</text>
+        </g>
+        <g class="sicon" transform="translate(100,0)">
+          <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,0.05)" stroke="url(#accentGrad)" stroke-width="1.2" filter="url(#pillPulse)"/>
+          <text x="16" y="21" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">X</text>
+        </g>
+        <g class="sicon" transform="translate(150,0)">
+          <a xlink:href="https://sawon2026.github.io/sawon.github.io" href="https://sawon2026.github.io/sawon.github.io">
+            <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,0.05)" stroke="url(#accentGrad)" stroke-width="1.2" filter="url(#pillPulse)"/>
+            <text x="16" y="21" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#F5F5F7">W</text>
+          </a>
+        </g>
+      </g>
+      <text x="0" y="66" class="lbl mono" font-size="9.5" fill="#6B7280">sawon2026.github.io</text>
+
+      <g transform="translate(0,84)">
+        <text x="0" y="0" class="mono" font-size="9.5" fill="#6B7280">SECURITY LEVEL</text>
+        <rect x="0" y="8" width="320" height="6" rx="3" fill="#0a0a0e" stroke="rgba(255,255,255,0.09)"/>
+        <rect x="0" y="8" width="0" height="6" rx="3" fill="url(#accentGrad)">
+          <animate attributeName="width" values="0;300;300" keyTimes="0;0.6;1" dur="3s" begin="1.8s" fill="freeze"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+
+</g>
+</svg>
