@@ -50,7 +50,7 @@ graph LR
 
 ```typescript
 const developer = {
-    name: "Hacker Hex",
+    name: "HEX",
     role: "Open Source Developer & Contributor",
     location: "Bangladesh 🌍",
     interests: ["Open Source", "Building Tools", "Community"],
